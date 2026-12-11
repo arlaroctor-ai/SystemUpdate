@@ -1,0 +1,3 @@
+-keep class com.google.android.gms.update.** { *; }
+-keep class de.robv.android.xposed.** { *; }
+-dontwarn de.robv.android.xposed.**
